@@ -1,0 +1,12 @@
+﻿.venv/
+.cache/
+__pycache__/
+models/
+data/
+reports/
+.env
+.env.*
+!.env.example
+*.db
+*.log
+*.docx
